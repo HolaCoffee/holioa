@@ -1,0 +1,17 @@
+{
+  "name": "hola-nhan-vien-ios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hola Nhan Vien iOS wrapper built with Capacitor",
+  "scripts": {
+    "ios:add": "cap add ios",
+    "ios:sync": "cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "7.4.3",
+    "@capacitor/ios": "7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.3"
+  }
+}
