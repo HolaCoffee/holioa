@@ -1,0 +1,9 @@
+{
+  "name": "Hola Nhân Viên",
+  "short_name": "Hola",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0070f4",
+  "orientation": "portrait"
+}
