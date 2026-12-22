@@ -16,18 +16,20 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@v4
 
-      - name: Verify web app source
-        run: |
-          test -s www/index.html || {
-            echo "::error::Missing www/index.html. Upload nhanvien(2).html to www/index.html in the repository."
-            exit 1
-          }
-
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+
+      - name: Download deployed Hola employee website
+        run: |
+          mkdir -p www
+          curl --fail --location --retry 3 --retry-delay 2 \
+            https://nhanvien.site/ \
+            --output www/index.html
+          test -s www/index.html
+          echo "Downloaded $(wc -c < www/index.html) bytes"
 
       - name: Install dependencies
         run: npm install
